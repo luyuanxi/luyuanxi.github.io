@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Jinjian Wang">
+  <title>Jinjian Wang 汪金剑 | HKUST</title>
+  <meta name="description" content="Jinjian Wang (汪金剑) is a PhD student in Computer Science and Engineering at HKUST studying millimeter-wave radar, wearable sensing and digital health.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>
+    try {
+      if (localStorage.getItem('jw-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+      if (localStorage.getItem('jw-lang') === 'zh') document.documentElement.lang = 'zh-CN';
+    } catch {}
+    document.documentElement.classList.add('js');
+  </script>
+  <script src="assets/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org", "@type": "Person",
+    "name": "Jinjian Wang", "alternateName": "汪金剑", "jobTitle": "PhD Student",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "The Hong Kong University of Science and Technology"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Huazhong University of Science and Technology"},
+    "sameAs": ["https://orcid.org/0009-0006-6741-9676", "https://qiansgroup.github.io/author/jinjian-wang-%E6%B1%AA%E9%87%91%E5%89%91/"]
+  }
+  </script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="group" viewBox="0 0 24 24"><circle cx="9" cy="7.5" r="3.6"/><path d="M2 20v-1.5A4.5 4.5 0 0 1 6.5 14h5a4.5 4.5 0 0 1 4.5 4.5V20m0-16a3.6 3.6 0 0 1 0 7m3 3.4c2 .6 3 2.2 3 4.1V20"/></symbol>
+    <symbol id="orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path stroke="var(--paper)" stroke-width="1.55" stroke-linecap="butt" d="M8 9v8M11 8.9v7.4h2.1a3.7 3.7 0 1 0 0-7.4Z"/><circle fill="var(--paper)" stroke="none" cx="8" cy="6.8" r="1"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13.2A9 9 0 0 1 10.8 3.1 9.1 9.1 0 1 0 20.9 13.2Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.7 1.7M18.3 18.3 20 20M4 20l1.7-1.7M18.3 5.7 20 4"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8M8 16h6"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M4 6h6v7c0 3-2 5-5 6m-1-13v7h6m4-7h6v7c0 3-2 5-5 6m-1-13v7h6"/></symbol>
+    <symbol id="data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 5.5v13a8 3.5 0 0 0 16 0v-13M4 12a8 3.5 0 0 0 16 0"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8c0 1.1.9 2 2 2"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1.5 9 10.5-5L22.5 9 12 14ZM5 11v5.5q7 5.5 14 0V11m3-1v6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  </svg>
+
+  <a class="skip" href="#about"><span data-en>Skip to content</span><span data-zh>跳到正文</span></a>
+  <header>
+    <div class="wrap masthead">
+      <a class="signature" href="#about" lang="en">Jinjian Wang</a>
+      <nav aria-label="Sections">
+        <a href="#about" aria-current="location"><span data-en>About Me</span><span data-zh>关于我</span></a>
+        <a href="#news"><span data-en>News</span><span data-zh>近况</span></a>
+        <a href="#publications"><span data-en>Publications</span><span data-zh>论文</span></a>
+        <a href="#education"><span data-en>Education</span><span data-zh>教育经历</span></a>
+      </nav>
+      <div class="utilities js-only">
+        <button id="lang"><span data-en lang="zh-CN">中文</span><span data-zh lang="en">EN</span></button>
+        <button id="theme" aria-label="Dark mode" aria-pressed="false">
+          <svg class="icon night" aria-hidden="true"><use href="#moon"/></svg>
+          <svg class="icon day" aria-hidden="true"><use href="#sun"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside>
+      <img class="portrait" src="assets/jinjian-wang.jpg" alt="Jinjian Wang 汪金剑" width="540" height="540">
+      <div class="identity">
+        <h1><span lang="en">Jinjian Wang</span> <span lang="zh-CN">汪金剑</span></h1>
+        <p class="role"><span data-en>PhD Student</span><span data-zh>博士研究生</span></p>
+        <p class="university"><span data-en>The Hong Kong University of Science and Technology</span><span data-zh>香港科技大学</span></p>
+      </div>
+      <ul class="contacts">
+        <li><a href="mailto:jwangjx@connect.ust.hk"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>jwangjx@connect.ust.hk</a></li>
+        <li><a rel="me" href="https://orcid.org/0009-0006-6741-9676"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg>ORCID</a></li>
+        <li><a href="https://qiansgroup.github.io/people/"><svg class="icon" aria-hidden="true"><use href="#group"/></svg><span data-en>Qian Group</span><span data-zh>张黔教授课题组</span></a></li>
+      </ul>
+    </aside>
+    <main>
+      <section id="about">
+        <div class="heading"><h2><span data-en>About Me</span><span data-zh>关于我</span></h2></div>
+        <div data-en>
+          <p>I’m a PhD student in <a href="https://cse.hkust.edu.hk/">Computer Science and Engineering</a> at the Hong Kong University of Science and Technology (HKUST), advised by <a href="https://cse.hkust.edu.hk/~qianzh/">Prof. Qian Zhang</a>.</p>
+          <p>I use <strong>millimeter-wave radar</strong> and <strong>wearable sensors</strong> to study movement in Parkinson’s disease. One question I work on is how to distinguish a natural pause during a meal from the slowing of movement known as bradykinesia.</p>
+        </div>
+        <div data-zh>
+          <p>我是汪金剑，目前在香港科技大学<a href="https://cse.hkust.edu.hk/">计算机科学与工程系</a>攻读博士学位，师从<a href="https://cse.hkust.edu.hk/~qianzh/">张黔教授</a>。</p>
+          <p>我用<strong>毫米波雷达</strong>和<strong>可穿戴传感器</strong>研究帕金森病患者在日常生活中的运动变化。比如，吃饭时手上的动作慢了下来，怎样从雷达信号中分辨这是自然的停顿，还是与帕金森病相关的动作迟缓？</p>
+        </div>
+      </section>
+
+      <section id="news">
+        <div class="heading"><h2><span data-en>News</span><span data-zh>近况</span></h2></div>
+        <ul class="news">
+          <li><time datetime="2026-09">2026.09</time>
+            <span data-en><b>ACM IMWUT</b> published <a href="#mmbrady">mmBrady</a>, our study of contactless bradykinesia monitoring.</span>
+            <span data-zh>我们用毫米波雷达监测上肢动作迟缓的研究 <a href="#mmbrady">mmBrady</a> 发表于 <b>ACM IMWUT</b>。</span></li>
+          <li><time datetime="2026-06">2026.06</time>
+            <span data-en>We published <a href="#pigdassess">PIGDAssess</a> on wearable gait and balance assessment in <b>ACM IMWUT</b>.</span>
+            <span data-zh>我们用可穿戴设备评估步态与平衡的研究 <a href="#pigdassess">PIGDAssess</a> 发表于 <b>ACM IMWUT</b>。</span></li>
+          <li><time datetime="2026-03">2026.03</time>
+            <span data-en>Our <a href="#easycog">EasyCog</a> dataset paper on cognitive assessment appeared in <b>ACM IMWUT</b>.</span>
+            <span data-zh>我们关于认知评估数据集 <a href="#easycog">EasyCog</a> 的论文发表于 <b>ACM IMWUT</b>。</span></li>
+          <li><time datetime="2025-11">2025.11</time>
+            <span data-en>Our paper on <a href="#mmtremor">mmTremor</a> for everyday tremor monitoring appeared at <b>ACM MobiCom</b>.</span>
+            <span data-zh>我们关于日常震颤监测的论文 <a href="#mmtremor">mmTremor</a> 发表于 <b>ACM MobiCom</b>。</span></li>
+        </ul>
+      </section>
+
+      <section id="publications">
+        <div class="heading">
+          <h2><span data-en>Publications</span><span data-zh>论文</span></h2>
+          <div class="filters js-only" role="group" aria-label="Filter publications">
+            <button data-filter="all" aria-pressed="true"><span data-en>All</span><span data-zh>全部</span></button>
+            <button data-filter="first" aria-pressed="false"><span data-en>First author</span><span data-zh>第一作者</span></button>
+          </div>
+        </div>
+        <p class="legend"><span data-en>* Equal contribution</span><span data-zh>* 共同第一作者</span></p>
+        <div class="papers">
+          <article id="mmbrady" data-first>
+            <div class="illustration" aria-hidden="true"></div>
+            <div class="paper-info">
+              <p class="venue" lang="en">ACM IMWUT 2026</p>
+              <h3 lang="en"><a href="https://doi.org/10.1145/3832039">Contactless Upper-Limb Bradykinesia Monitoring for Parkinson's Disease via Semantic-Aware mmWave Sensing in Daily Life</a></h3>
+              <p class="authors" lang="en"><strong>Jinjian&nbsp;Wang<sup>*</sup></strong>, Qingyong&nbsp;Hu<sup>*</sup>, Yizhen&nbsp;Zhang, Yuxuan&nbsp;Zhou, Guihua&nbsp;Li, Qian&nbsp;Zhang</p>
+              <div class="resources">
+                <a href="https://dl.acm.org/doi/pdf/10.1145/3832039"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>PDF</a>
+                <a href="https://doi.org/10.1145/3832039">DOI</a>
+                <button class="cite js-only" aria-haspopup="dialog" aria-label="BibTeX · mmBrady"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+              </div>
+            </div>
+            <template>@article{wang2026mmbrady,
+  author = {Wang, Jinjian and Hu, Qingyong and Zhang, Yizhen and Zhou, Yuxuan and Li, Guihua and Zhang, Qian},
+  title = {{Contactless Upper-Limb Bradykinesia Monitoring for Parkinson's Disease via Semantic-Aware mmWave Sensing in Daily Life}},
+  journal = {Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies},
+  year = {2026},
+  volume = {10},
+  number = {3},
+  articleno = {157},
+  numpages = {26},
+  publisher = {Association for Computing Machinery},
+  doi = {10.1145/3832039},
+  url = {https://doi.org/10.1145/3832039}
+}</template>
+          </article>
+
+          <article id="pigdassess">
+            <div class="illustration" aria-hidden="true"></div>
+            <div class="paper-info">
+              <p class="venue" lang="en">ACM IMWUT 2026</p>
+              <h3 lang="en"><a href="https://doi.org/10.1145/3810193">PIGDAssess: Wearable Dual-Task Sensing for Self-Administered PIGD Assessment in Parkinson's Disease</a></h3>
+              <p class="authors" lang="en">Yizhen&nbsp;Zhang, <strong>Jinjian&nbsp;Wang</strong>, Wentao&nbsp;Xie, Qingyong&nbsp;Hu, Haiyan&nbsp;Hu, Guihua&nbsp;Li, Qian&nbsp;Zhang</p>
+              <div class="resources">
+                <a href="https://www.yizhenzhang.com/papers/PIGDAssess.pdf"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>PDF</a>
+                <a href="https://doi.org/10.1145/3810193">DOI</a>
+                <a href="https://zenodo.org/records/19450832"><svg class="icon" aria-hidden="true"><use href="#data"/></svg><span data-en>Dataset (restricted)</span><span data-zh>数据集（访问受限）</span></a>
+                <button class="cite js-only" aria-haspopup="dialog" aria-label="BibTeX · PIGDAssess"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+              </div>
+            </div>
+            <template>@article{zhang2026pigdassess,
+  author = {Zhang, Yizhen and Wang, Jinjian and Xie, Wentao and Hu, Qingyong and Hu, Haiyan and Li, Guihua and Zhang, Qian},
+  title = {{PIGDAssess: Wearable Dual-Task Sensing for Self-Administered PIGD Assessment in Parkinson's Disease}},
+  journal = {Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies},
+  year = {2026},
+  volume = {10},
+  number = {2},
+  articleno = {75},
+  numpages = {31},
+  publisher = {Association for Computing Machinery},
+  doi = {10.1145/3810193},
+  url = {https://doi.org/10.1145/3810193}
+}</template>
+          </article>
+
+          <article id="easycog">
+            <div class="illustration" aria-hidden="true"></div>
+            <div class="paper-info">
+              <p class="venue" lang="en">ACM IMWUT 2026</p>
+              <h3 lang="en"><a href="https://doi.org/10.1145/3789682">The EasyCog Dataset: Towards Easier Cognitive Assessment with Passive Video Watching</a></h3>
+              <p class="authors" lang="en">Qingyong&nbsp;Hu<sup>*</sup>, Yuxuan&nbsp;Zhou<sup>*</sup>, <strong>Jinjian&nbsp;Wang</strong>, Yanbin&nbsp;Gong, Yizhen&nbsp;Zhang, Jingnan&nbsp;Sun, Jian&nbsp;Yao, Qijia&nbsp;Shao, Lili&nbsp;Qiu, Qian&nbsp;Zhang, Guihua&nbsp;Li</p>
+              <div class="resources">
+                <a href="https://qingyong-hu.github.io/files/papers/imwut26-easycog.pdf"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>PDF</a>
+                <a href="https://doi.org/10.1145/3789682">DOI</a>
+                <a href="https://github.com/EasyCog/EasyCog-Benchmark"><svg class="icon" aria-hidden="true"><use href="#data"/></svg><span data-en>Benchmark</span><span data-zh>基准代码</span></a>
+                <button class="cite js-only" aria-haspopup="dialog" aria-label="BibTeX · EasyCog"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+              </div>
+            </div>
+            <template>@article{hu2026easycog,
+  author = {Hu, Qingyong and Zhou, Yuxuan and Wang, Jinjian and Gong, Yanbin and Zhang, Yizhen and Sun, Jingnan and Yao, Jian and Shao, Qijia and Qiu, Lili and Zhang, Qian and Li, Guihua},
+  title = {{The EasyCog Dataset: Towards Easier Cognitive Assessment with Passive Video Watching}},
+  journal = {Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies},
+  year = {2026},
+  volume = {10},
+  number = {1},
+  articleno = {5},
+  numpages = {28},
+  publisher = {Association for Computing Machinery},
+  doi = {10.1145/3789682},
+  url = {https://doi.org/10.1145/3789682}
+}</template>
+          </article>
+
+          <article id="mmtremor">
+            <div class="illustration" aria-hidden="true"></div>
+            <div class="paper-info">
+              <p class="venue" lang="en">ACM MobiCom 2025</p>
+              <h3 lang="en"><a href="https://doi.org/10.1145/3680207.3723488">mmTremor: Practical Tremor Monitoring for Parkinson's Disease and Essential Tremor in Daily Life</a></h3>
+              <p class="authors" lang="en">Qingyong&nbsp;Hu<sup>*</sup>, Yuxuan&nbsp;Zhou<sup>*</sup>, <strong>Jinjian&nbsp;Wang</strong>, Zirui&nbsp;Huang, Guihua&nbsp;Li, Qianhui&nbsp;Xu, Qian&nbsp;Zhang</p>
+              <div class="resources">
+                <a href="https://qingyong-hu.github.io/files/papers/mobicom25-mmtremor.pdf"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>PDF</a>
+                <a href="https://doi.org/10.1145/3680207.3723488">DOI</a>
+                <button class="cite js-only" aria-haspopup="dialog" aria-label="BibTeX · mmTremor"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+              </div>
+            </div>
+            <template>@inproceedings{hu2025mmtremor,
+  author = {Hu, Qingyong and Zhou, Yuxuan and Wang, Jinjian and Huang, Zirui and Li, Guihua and Xu, Qianhui and Zhang, Qian},
+  title = {{mmTremor: Practical Tremor Monitoring for Parkinson's Disease and Essential Tremor in Daily Life}},
+  booktitle = {Proceedings of the 31st Annual International Conference on Mobile Computing and Networking},
+  year = {2025},
+  series = {ACM MobiCom '25},
+  pages = {498--512},
+  publisher = {Association for Computing Machinery},
+  doi = {10.1145/3680207.3723488},
+  url = {https://doi.org/10.1145/3680207.3723488}
+}</template>
+          </article>
+        </div>
+        <a class="bibliography" href="publications.bib" download><span data-en>Download all citations (.bib)</span><span data-zh>下载全部引用（.bib）</span></a>
+      </section>
+
+      <section id="education">
+        <div class="heading"><h2><span data-en>Education</span><span data-zh>教育经历</span></h2></div>
+        <div class="school">
+          <svg class="icon" aria-hidden="true"><use href="#cap"/></svg>
+          <div>
+            <h3><span data-en>The Hong Kong University of Science and Technology</span><span data-zh>香港科技大学</span></h3>
+            <p><span data-en>PhD student in Computer Science and Engineering</span><span data-zh>计算机科学与工程系 · 博士在读</span></p>
+          </div>
+        </div>
+        <div class="school">
+          <svg class="icon" aria-hidden="true"><use href="#cap"/></svg>
+          <div>
+            <h3><span data-en>Huazhong University of Science and Technology</span><span data-zh>华中科技大学</span></h3>
+            <p><span data-en>BEng in Electronic Information Engineering</span><span data-zh>电子信息工程 · 工学学士</span></p>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <span>© 2026 <span data-en>Jinjian Wang</span><span data-zh>汪金剑</span></span>
+        <a href="#about"><span data-en>Back to top</span><span data-zh>返回顶部</span></a>
+      </footer>
+    </main>
+  </div>
+
+  <dialog aria-labelledby="citation-title">
+    <div class="dialog-top">
+      <h2 id="citation-title">BibTeX</h2>
+      <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#close"/></svg></button></form>
+    </div>
+    <pre tabindex="0" lang="en"></pre>
+    <div class="tools">
+      <a id="download" download><span data-en>Download .bib</span><span data-zh>下载 .bib</span></a>
+      <button id="copy-citation"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite"></span></button>
+    </div>
+  </dialog>
+</body>
+</html>
